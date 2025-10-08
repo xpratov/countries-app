@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --blue-900: #2b3945;
+  --blue-950: #202c37;
+  --grey-950: #111517;
+  --grey-400: #808080;
+  --grey-50: #fcfcfc;
+  --white: #ffffff;
+}
+
+.changing-theme {
+  --blue-900: #202c37;
+  --blue-950: #ffffff;
+  --grey-950: #ffffff;;
+  --grey-400: #a0a0a0;
+  --grey-50: #202C36;;
+  --white: #2B3844;;
+}
+
+.nunito-sans-300 {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+.nunito-sans-600 {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+.nunito-sans-800 {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+
+button:hover{
+  cursor: pointer;
+  opacity: 0.8;
+}
