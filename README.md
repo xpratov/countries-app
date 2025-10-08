@@ -17,26 +17,27 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
+![Screenshot](./screenshot.jpg)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [Add solution URL here](https://github.com/xpratov/countries-app)
 - Live Site URL: [Add live site URL here](https://your-live-site-url.com)
 
 ### Built with
 
 - Semantic HTML5 markup
 - CSS custom properties
-- Flexbox
-- CSS Grid
+- Flexbox, CSS Grid
 - Mobile-first workflow
+- Locale API
 - [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
+- [TailwindCSS](https://tailwindcss.com/) - CSS library
 
-## Author
+### Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
+- Website - [pratov.uz](https://pratov.uz)  
+- X (Twitter) - [@xpratov](https://x.com/xpratov)  
+- Telegram - [@xpratov](https://t.me/xpratov)  
+- LinkedIn - [@pratov](https://www.linkedin.com/in/pratov)  
+- Instagram - [@xpratov](https://www.instagram.com/xpratov)  
